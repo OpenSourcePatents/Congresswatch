@@ -1101,9 +1101,13 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
+          "Education",
           "Finance & Banking"
         ],
         "keyword_hits": {
+          "Education": [
+            "grant"
+          ],
           "Finance & Banking": [
             "bank",
             "financial",
@@ -1246,9 +1250,15 @@
       "similar_member_bills": [],
       "cosponsors": [],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Education"
+        ],
+        "keyword_hits": {
+          "Education": [
+            "education"
+          ]
+        }
       }
     },
     {
@@ -1294,9 +1304,21 @@
         "M001221"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Healthcare",
+          "Education"
+        ],
+        "keyword_hits": {
+          "Healthcare": [
+            "provider",
+            "mental_health"
+          ],
+          "Education": [
+            "education",
+            "grant"
+          ]
+        }
       }
     },
     {
@@ -1453,11 +1475,11 @@
       }
     }
   ],
-  "bills_updated": "2026-12-02T05:36:31.510205+00:00",
+  "bills_updated": "2026-12-03T10:33:53.038099+00:00",
   "bills_count": 10,
-  "donor_alignment_score": 10.0,
+  "donor_alignment_score": 20.0,
   "alec_match_count": 0,
-  "donor_match_count": 2,
+  "donor_match_count": 4,
   "edgar_status": "unresolved",
   "votes_fail_count": 60,
   "top_donors_list": [

@@ -972,13 +972,9 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
-          "Real Estate",
           "Finance & Banking"
         ],
         "keyword_hits": {
-          "Real Estate": [
-            "development"
-          ],
           "Finance & Banking": [
             "financial",
             "interest"
@@ -1193,11 +1189,16 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
-          "Finance & Banking"
+          "Finance & Banking",
+          "Oil & Gas"
         ],
         "keyword_hits": {
           "Finance & Banking": [
             "interest"
+          ],
+          "Oil & Gas": [
+            "energy",
+            "natural gas"
           ]
         }
       }
@@ -1243,9 +1244,15 @@
         "W000804"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Oil & Gas"
+        ],
+        "keyword_hits": {
+          "Oil & Gas": [
+            "energy"
+          ]
+        }
       }
     },
     {
@@ -1287,16 +1294,9 @@
       "similar_member_bills": [],
       "cosponsors": [],
       "donor_interest": {
-        "match": true,
-        "matched_industries": [
-          "Real Estate"
-        ],
-        "keyword_hits": {
-          "Real Estate": [
-            "construction",
-            "development"
-          ]
-        }
+        "match": false,
+        "matched_industries": [],
+        "keyword_hits": {}
       }
     },
     {
@@ -1388,14 +1388,9 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
-          "Real Estate",
           "Technology"
         ],
         "keyword_hits": {
-          "Real Estate": [
-            "construction",
-            "development"
-          ],
           "Technology": [
             "technology",
             "data"
@@ -1444,17 +1439,23 @@
         "B001298"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Healthcare"
+        ],
+        "keyword_hits": {
+          "Healthcare": [
+            "mental_health"
+          ]
+        }
       }
     }
   ],
-  "bills_updated": "2026-12-02T05:12:29.659278+00:00",
+  "bills_updated": "2026-12-03T10:06:48.885446+00:00",
   "bills_count": 10,
-  "donor_alignment_score": 25.0,
+  "donor_alignment_score": 30.0,
   "alec_match_count": 0,
-  "donor_match_count": 5,
+  "donor_match_count": 6,
   "edgar_status": "unresolved",
   "votes_fail_count": 66,
   "top_donors_list": [

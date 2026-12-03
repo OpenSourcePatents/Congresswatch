@@ -970,9 +970,15 @@
         "B001278"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Oil & Gas"
+        ],
+        "keyword_hits": {
+          "Oil & Gas": [
+            "climate"
+          ]
+        }
       }
     },
     {
@@ -1022,9 +1028,22 @@
         "G000591"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Technology",
+          "Oil & Gas"
+        ],
+        "keyword_hits": {
+          "Technology": [
+            "technology"
+          ],
+          "Oil & Gas": [
+            "energy",
+            "fossil",
+            "pipeline",
+            "fossil_fuel"
+          ]
+        }
       }
     },
     {
@@ -1068,9 +1087,16 @@
         "K000375"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Finance & Banking"
+        ],
+        "keyword_hits": {
+          "Finance & Banking": [
+            "financial",
+            "investment"
+          ]
+        }
       }
     },
     {
@@ -1113,7 +1139,7 @@
         {
           "bill_id": "SRES923-119",
           "sponsor_id": "B001236",
-          "similarity_score": 0.887
+          "similarity_score": 0.89
         }
       ],
       "cosponsors": [
@@ -1177,9 +1203,17 @@
         "B001278"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Finance & Banking"
+        ],
+        "keyword_hits": {
+          "Finance & Banking": [
+            "bank",
+            "interest",
+            "investment"
+          ]
+        }
       }
     },
     {
@@ -1223,7 +1257,10 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
-          "Agriculture"
+          "Agriculture",
+          "Finance & Banking",
+          "Technology",
+          "Oil & Gas"
         ],
         "keyword_hits": {
           "Agriculture": [
@@ -1232,6 +1269,22 @@
             "crop",
             "usda",
             "food"
+          ],
+          "Finance & Banking": [
+            "financial",
+            "credit",
+            "loan",
+            "interest",
+            "investment"
+          ],
+          "Technology": [
+            "technology",
+            "data",
+            "broadband"
+          ],
+          "Oil & Gas": [
+            "energy",
+            "carbon"
           ]
         }
       }
@@ -1282,9 +1335,21 @@
         "V000138"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Finance & Banking",
+          "Technology"
+        ],
+        "keyword_hits": {
+          "Finance & Banking": [
+            "credit",
+            "investment"
+          ],
+          "Technology": [
+            "internet",
+            "software"
+          ]
+        }
       }
     },
     {
@@ -1454,11 +1519,11 @@
       }
     }
   ],
-  "bills_updated": "2026-12-02T05:06:47.697066+00:00",
+  "bills_updated": "2026-12-03T09:57:37.569772+00:00",
   "bills_count": 10,
-  "donor_alignment_score": 15.0,
+  "donor_alignment_score": 40.0,
   "alec_match_count": 0,
-  "donor_match_count": 3,
+  "donor_match_count": 8,
   "edgar_status": "unresolved",
   "travel": [
     {

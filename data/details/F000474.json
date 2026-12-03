@@ -980,17 +980,17 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
-          "Real Estate",
-          "Technology"
+          "Technology",
+          "Real Estate"
         ],
         "keyword_hits": {
-          "Real Estate": [
-            "housing",
-            "construction"
-          ],
           "Technology": [
             "internet",
             "software"
+          ],
+          "Real Estate": [
+            "housing",
+            "construction"
           ]
         }
       }
@@ -1038,25 +1038,29 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
-          "Real Estate",
           "Technology",
-          "Finance & Banking"
+          "Real Estate",
+          "Finance & Banking",
+          "Healthcare"
         ],
         "keyword_hits": {
-          "Real Estate": [
-            "housing"
-          ],
           "Technology": [
             "technology",
             "data",
             "privacy",
             "artificial_intelligence"
           ],
+          "Real Estate": [
+            "housing"
+          ],
           "Finance & Banking": [
             "bank",
             "financial",
             "credit",
             "blockchain"
+          ],
+          "Healthcare": [
+            "insurance"
           ]
         }
       }
@@ -1296,9 +1300,15 @@
       "similar_member_bills": [],
       "cosponsors": [],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Healthcare"
+        ],
+        "keyword_hits": {
+          "Healthcare": [
+            "provider"
+          ]
+        }
       }
     },
     {
@@ -1349,7 +1359,8 @@
         "match": true,
         "matched_industries": [
           "Real Estate",
-          "Finance & Banking"
+          "Finance & Banking",
+          "Healthcare"
         ],
         "keyword_hits": {
           "Real Estate": [
@@ -1364,6 +1375,9 @@
             "loan",
             "mortgage",
             "interest"
+          ],
+          "Healthcare": [
+            "insurance"
           ]
         }
       }
@@ -1491,11 +1505,11 @@
       }
     }
   ],
-  "bills_updated": "2026-12-02T05:17:09.614549+00:00",
+  "bills_updated": "2026-12-03T10:12:40.679737+00:00",
   "bills_count": 10,
-  "donor_alignment_score": 30.0,
+  "donor_alignment_score": 35.0,
   "alec_match_count": 0,
-  "donor_match_count": 6,
+  "donor_match_count": 7,
   "edgar_status": "unresolved",
   "travel": [
     {

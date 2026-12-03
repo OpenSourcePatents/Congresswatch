@@ -962,7 +962,7 @@
       ],
       "has_text": true,
       "similarity_score": null,
-      "alec_best_similarity": 0.093,
+      "alec_best_similarity": 0.094,
       "match_type": "member_bill",
       "alec_match": null,
       "similar_member_bills": [
@@ -980,9 +980,15 @@
         "F000476"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Technology"
+        ],
+        "keyword_hits": {
+          "Technology": [
+            "data"
+          ]
+        }
       }
     },
     {
@@ -1035,9 +1041,15 @@
         "L000599"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Real Estate"
+        ],
+        "keyword_hits": {
+          "Real Estate": [
+            "development"
+          ]
+        }
       }
     },
     {
@@ -1088,9 +1100,20 @@
         "F000466"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Healthcare",
+          "Technology"
+        ],
+        "keyword_hits": {
+          "Healthcare": [
+            "provider",
+            "mental_health"
+          ],
+          "Technology": [
+            "data"
+          ]
+        }
       }
     },
     {
@@ -1151,9 +1174,13 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
+          "Healthcare",
           "Finance & Banking"
         ],
         "keyword_hits": {
+          "Healthcare": [
+            "insurance"
+          ],
           "Finance & Banking": [
             "interest"
           ]
@@ -1201,9 +1228,13 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
+          "Real Estate",
           "Finance & Banking"
         ],
         "keyword_hits": {
+          "Real Estate": [
+            "development"
+          ],
           "Finance & Banking": [
             "credit"
           ]
@@ -1261,11 +1292,24 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
-          "Finance & Banking"
+          "Healthcare",
+          "Defense & Military",
+          "Finance & Banking",
+          "Technology"
         ],
         "keyword_hits": {
+          "Healthcare": [
+            "medicare",
+            "reimbursement"
+          ],
+          "Defense & Military": [
+            "procurement"
+          ],
           "Finance & Banking": [
             "financial"
+          ],
+          "Technology": [
+            "data"
           ]
         }
       }
@@ -1361,9 +1405,15 @@
         "O000173"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Technology"
+        ],
+        "keyword_hits": {
+          "Technology": [
+            "technology"
+          ]
+        }
       }
     },
     {
@@ -1399,7 +1449,7 @@
       ],
       "has_text": true,
       "similarity_score": null,
-      "alec_best_similarity": 0.072,
+      "alec_best_similarity": 0.073,
       "match_type": null,
       "alec_match": null,
       "similar_member_bills": [],
@@ -1410,9 +1460,14 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
+          "Real Estate",
           "Finance & Banking"
         ],
         "keyword_hits": {
+          "Real Estate": [
+            "development",
+            "property"
+          ],
           "Finance & Banking": [
             "financial",
             "interest"
@@ -1468,11 +1523,11 @@
       }
     }
   ],
-  "bills_updated": "2026-12-02T05:27:30.776032+00:00",
+  "bills_updated": "2026-12-03T10:24:32.717374+00:00",
   "bills_count": 10,
-  "donor_alignment_score": 20.0,
+  "donor_alignment_score": 40.0,
   "alec_match_count": 0,
-  "donor_match_count": 4,
+  "donor_match_count": 8,
   "edgar_status": "unresolved",
   "votes_fail_count": 59,
   "travel": [

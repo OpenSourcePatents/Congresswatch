@@ -982,9 +982,16 @@
       ],
       "cosponsors": [],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Finance & Banking"
+        ],
+        "keyword_hits": {
+          "Finance & Banking": [
+            "financial",
+            "credit"
+          ]
+        }
       }
     },
     {
@@ -1075,7 +1082,7 @@
       ],
       "has_text": true,
       "similarity_score": null,
-      "alec_best_similarity": 0.065,
+      "alec_best_similarity": 0.064,
       "match_type": "member_bill",
       "alec_match": null,
       "similar_member_bills": [
@@ -1147,9 +1154,15 @@
       "similar_member_bills": [],
       "cosponsors": [],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Finance & Banking"
+        ],
+        "keyword_hits": {
+          "Finance & Banking": [
+            "financial"
+          ]
+        }
       }
     },
     {
@@ -1205,11 +1218,16 @@
         "match": true,
         "matched_industries": [
           "Real Estate",
+          "Finance & Banking",
           "Education"
         ],
         "keyword_hits": {
           "Real Estate": [
             "development"
+          ],
+          "Finance & Banking": [
+            "financial",
+            "credit"
           ],
           "Education": [
             "education",
@@ -1331,11 +1349,22 @@
         "match": true,
         "matched_industries": [
           "Real Estate",
+          "Healthcare",
+          "Finance & Banking",
           "Education"
         ],
         "keyword_hits": {
           "Real Estate": [
             "housing"
+          ],
+          "Healthcare": [
+            "insurance"
+          ],
+          "Finance & Banking": [
+            "bank",
+            "financial",
+            "loan",
+            "federal_reserve"
           ],
           "Education": [
             "loan"
@@ -1393,6 +1422,7 @@
         "match": true,
         "matched_industries": [
           "Real Estate",
+          "Finance & Banking",
           "Education"
         ],
         "keyword_hits": {
@@ -1400,6 +1430,9 @@
             "housing",
             "construction",
             "development"
+          ],
+          "Finance & Banking": [
+            "financial"
           ],
           "Education": [
             "grant"
@@ -1498,22 +1531,30 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
-          "Real Estate"
+          "Real Estate",
+          "Finance & Banking"
         ],
         "keyword_hits": {
           "Real Estate": [
             "mortgage",
             "foreclosure"
+          ],
+          "Finance & Banking": [
+            "financial",
+            "credit",
+            "mortgage",
+            "investment",
+            "lending"
           ]
         }
       }
     }
   ],
-  "bills_updated": "2026-12-02T05:29:09.191083+00:00",
+  "bills_updated": "2026-12-03T10:26:38.301201+00:00",
   "bills_count": 10,
-  "donor_alignment_score": 30.0,
+  "donor_alignment_score": 40.0,
   "alec_match_count": 0,
-  "donor_match_count": 6,
+  "donor_match_count": 8,
   "edgar_status": "unresolved",
   "votes_fail_count": 58,
   "travel": [

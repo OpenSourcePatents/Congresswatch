@@ -1130,7 +1130,7 @@
       ],
       "has_text": true,
       "similarity_score": null,
-      "alec_best_similarity": 0.038,
+      "alec_best_similarity": 0.039,
       "match_type": null,
       "alec_match": null,
       "similar_member_bills": [],
@@ -1141,19 +1141,19 @@
         "match": true,
         "matched_industries": [
           "Real Estate",
-          "Technology",
-          "Finance & Banking"
+          "Oil & Gas",
+          "Technology"
         ],
         "keyword_hits": {
           "Real Estate": [
             "development"
           ],
+          "Oil & Gas": [
+            "energy"
+          ],
           "Technology": [
             "technology",
             "internet"
-          ],
-          "Finance & Banking": [
-            "investment"
           ]
         }
       }
@@ -1204,11 +1204,15 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
-          "Real Estate"
+          "Real Estate",
+          "Oil & Gas"
         ],
         "keyword_hits": {
           "Real Estate": [
             "development"
+          ],
+          "Oil & Gas": [
+            "energy"
           ]
         }
       }
@@ -1351,14 +1355,14 @@
       "alec_match": null,
       "similar_member_bills": [
         {
+          "bill_id": "HR10224-119",
+          "sponsor_id": "B001327",
+          "similarity_score": 0.852
+        },
+        {
           "bill_id": "HR9905-119",
           "sponsor_id": "G000599",
           "similarity_score": 0.849
-        },
-        {
-          "bill_id": "HR10224-119",
-          "sponsor_id": "B001327",
-          "similarity_score": 0.846
         },
         {
           "bill_id": "S5241-119",
@@ -1432,21 +1436,19 @@
         "match": true,
         "matched_industries": [
           "Real Estate",
-          "Technology",
-          "Finance & Banking"
+          "Healthcare",
+          "Technology"
         ],
         "keyword_hits": {
           "Real Estate": [
             "housing",
             "tenant"
           ],
+          "Healthcare": [
+            "medicaid"
+          ],
           "Technology": [
             "data"
-          ],
-          "Finance & Banking": [
-            "financial",
-            "credit",
-            "interest"
           ]
         }
       }
@@ -1512,7 +1514,7 @@
       }
     }
   ],
-  "bills_updated": "2026-12-02T04:58:50.754203+00:00",
+  "bills_updated": "2026-12-03T09:50:41.307796+00:00",
   "bills_count": 10,
   "donor_alignment_score": 15.0,
   "alec_match_count": 0,
