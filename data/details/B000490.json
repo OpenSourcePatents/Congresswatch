@@ -1039,9 +1039,17 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
+          "Technology",
+          "Agriculture",
           "Education"
         ],
         "keyword_hits": {
+          "Technology": [
+            "technology"
+          ],
+          "Agriculture": [
+            "agriculture"
+          ],
           "Education": [
             "education"
           ]
@@ -1088,7 +1096,7 @@
         {
           "bill_id": "SRES702-119",
           "sponsor_id": "C001088",
-          "similarity_score": 0.934
+          "similarity_score": 0.94
         }
       ],
       "cosponsors": [
@@ -1097,9 +1105,13 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
+          "Technology",
           "Education"
         ],
         "keyword_hits": {
+          "Technology": [
+            "technology"
+          ],
           "Education": [
             "education",
             "college"
@@ -1140,7 +1152,7 @@
       ],
       "has_text": true,
       "similarity_score": null,
-      "alec_best_similarity": 0.035,
+      "alec_best_similarity": 0.036,
       "match_type": null,
       "alec_match": null,
       "similar_member_bills": [],
@@ -1151,16 +1163,28 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
-          "Education",
-          "Finance & Banking"
+          "Finance & Banking",
+          "Technology",
+          "Agriculture",
+          "Education"
         ],
         "keyword_hits": {
-          "Education": [
-            "education"
-          ],
           "Finance & Banking": [
             "interest",
             "investment"
+          ],
+          "Technology": [
+            "data"
+          ],
+          "Agriculture": [
+            "agriculture",
+            "farm",
+            "food",
+            "rural",
+            "conservation"
+          ],
+          "Education": [
+            "education"
           ]
         }
       }
@@ -1204,9 +1228,16 @@
       "similar_member_bills": [],
       "cosponsors": [],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Agriculture"
+        ],
+        "keyword_hits": {
+          "Agriculture": [
+            "agriculture",
+            "crop"
+          ]
+        }
       }
     },
     {
@@ -1250,9 +1281,15 @@
         "K000399"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Technology"
+        ],
+        "keyword_hits": {
+          "Technology": [
+            "data"
+          ]
+        }
       }
     },
     {
@@ -1288,7 +1325,7 @@
       ],
       "has_text": true,
       "similarity_score": null,
-      "alec_best_similarity": 0.028,
+      "alec_best_similarity": 0.029,
       "match_type": null,
       "alec_match": null,
       "similar_member_bills": [],
@@ -1307,16 +1344,20 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
-          "Education",
-          "Finance & Banking"
+          "Finance & Banking",
+          "Agriculture",
+          "Education"
         ],
         "keyword_hits": {
-          "Education": [
-            "education"
-          ],
           "Finance & Banking": [
             "financial",
             "interest"
+          ],
+          "Agriculture": [
+            "conservation"
+          ],
+          "Education": [
+            "education"
           ]
         }
       }
@@ -1421,16 +1462,20 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
-          "Education",
-          "Finance & Banking"
+          "Finance & Banking",
+          "Agriculture",
+          "Education"
         ],
         "keyword_hits": {
-          "Education": [
-            "education"
-          ],
           "Finance & Banking": [
             "financial",
             "interest"
+          ],
+          "Agriculture": [
+            "conservation"
+          ],
+          "Education": [
+            "education"
           ]
         }
       }
@@ -1497,11 +1542,11 @@
       }
     }
   ],
-  "bills_updated": "2026-12-03T10:46:39.905247+00:00",
+  "bills_updated": "2026-12-04T18:45:51.750761+00:00",
   "bills_count": 10,
-  "donor_alignment_score": 25.0,
+  "donor_alignment_score": 35.0,
   "alec_match_count": 0,
-  "donor_match_count": 5,
+  "donor_match_count": 7,
   "edgar_status": "unresolved",
   "votes_fail_count": 60,
   "travel": [

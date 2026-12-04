@@ -1009,7 +1009,7 @@
       ],
       "has_text": true,
       "similarity_score": null,
-      "alec_best_similarity": 0.082,
+      "alec_best_similarity": 0.081,
       "match_type": "member_bill",
       "alec_match": null,
       "similar_member_bills": [
@@ -1077,9 +1077,15 @@
         "N000147"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Technology"
+        ],
+        "keyword_hits": {
+          "Technology": [
+            "privacy"
+          ]
+        }
       }
     },
     {
@@ -1115,7 +1121,7 @@
       ],
       "has_text": true,
       "similarity_score": null,
-      "alec_best_similarity": 0.078,
+      "alec_best_similarity": 0.077,
       "match_type": "member_bill",
       "alec_match": null,
       "similar_member_bills": [
@@ -1229,7 +1235,7 @@
         {
           "bill_id": "HJRES161-119",
           "sponsor_id": "B001281",
-          "similarity_score": 0.939
+          "similarity_score": 0.94
         },
         {
           "bill_id": "HJRES160-119",
@@ -1392,7 +1398,7 @@
         {
           "bill_id": "S4289-119",
           "sponsor_id": "S001150",
-          "similarity_score": 0.858
+          "similarity_score": 0.857
         }
       ],
       "cosponsors": [
@@ -1458,21 +1464,26 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
-          "Real Estate"
+          "Real Estate",
+          "Technology"
         ],
         "keyword_hits": {
           "Real Estate": [
             "construction"
+          ],
+          "Technology": [
+            "technology",
+            "data"
           ]
         }
       }
     }
   ],
-  "bills_updated": "2026-12-03T10:26:22.727506+00:00",
+  "bills_updated": "2026-12-04T17:48:23.915378+00:00",
   "bills_count": 10,
-  "donor_alignment_score": 10.0,
+  "donor_alignment_score": 15.0,
   "alec_match_count": 0,
-  "donor_match_count": 2,
+  "donor_match_count": 3,
   "edgar_status": "unresolved",
   "votes_fail_count": 60,
   "travel": [

@@ -972,9 +972,17 @@
         "D000230"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Education"
+        ],
+        "keyword_hits": {
+          "Education": [
+            "education",
+            "college",
+            "grant"
+          ]
+        }
       }
     },
     {
@@ -1029,11 +1037,11 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
-          "Healthcare"
+          "Education"
         ],
         "keyword_hits": {
-          "Healthcare": [
-            "reimbursement"
+          "Education": [
+            "accreditation"
           ]
         }
       }
@@ -1087,9 +1095,14 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
+          "Education",
           "Technology"
         ],
         "keyword_hits": {
+          "Education": [
+            "education",
+            "grant"
+          ],
           "Technology": [
             "technology",
             "data"
@@ -1149,17 +1162,19 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
-          "Technology",
-          "Healthcare"
+          "Education",
+          "Technology"
         ],
         "keyword_hits": {
+          "Education": [
+            "education",
+            "school",
+            "student",
+            "loan"
+          ],
           "Technology": [
             "technology",
             "data"
-          ],
-          "Healthcare": [
-            "insurance",
-            "reimbursement"
           ]
         }
       }
@@ -1322,9 +1337,15 @@
         "H001098"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Education"
+        ],
+        "keyword_hits": {
+          "Education": [
+            "grant"
+          ]
+        }
       }
     },
     {
@@ -1414,27 +1435,29 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
-          "Technology",
-          "Healthcare"
+          "Education",
+          "Technology"
         ],
         "keyword_hits": {
+          "Education": [
+            "education",
+            "school",
+            "student",
+            "loan"
+          ],
           "Technology": [
             "technology",
             "data"
-          ],
-          "Healthcare": [
-            "insurance",
-            "reimbursement"
           ]
         }
       }
     }
   ],
-  "bills_updated": "2026-12-03T10:19:38.752652+00:00",
+  "bills_updated": "2026-12-04T17:42:14.997692+00:00",
   "bills_count": 10,
-  "donor_alignment_score": 20.0,
+  "donor_alignment_score": 30.0,
   "alec_match_count": 0,
-  "donor_match_count": 4,
+  "donor_match_count": 6,
   "edgar_status": "unresolved",
   "votes_fail_count": 61,
   "top_donors_list": [
