@@ -931,18 +931,68 @@
       "introduced_date": "2026-12-07",
       "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S6028; text: CR S6020-6021)",
       "url": "https://api.congress.gov/v3/bill/119/sres/986?format=json",
-      "keywords": [],
-      "has_text": false,
+      "keywords": [
+        "homelessness",
+        "youth",
+        "children",
+        "school",
+        "year",
+        "students",
+        "homeless",
+        "percent",
+        "december",
+        "awareness",
+        "national",
+        "experiencing",
+        "likely",
+        "child",
+        "high",
+        "month",
+        "infants",
+        "experienced",
+        "educational",
+        "housing"
+      ],
+      "has_text": true,
       "similarity_score": null,
-      "alec_best_similarity": 0.0,
-      "match_type": null,
+      "alec_best_similarity": 0.079,
+      "match_type": "member_bill",
       "alec_match": null,
-      "similar_member_bills": [],
-      "cosponsors": [],
+      "similar_member_bills": [
+        {
+          "bill_id": "HRES1676-119",
+          "sponsor_id": "B001278",
+          "similarity_score": 0.946
+        }
+      ],
+      "cosponsors": [
+        "C001035"
+      ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Finance & Banking",
+          "Real Estate",
+          "Education",
+          "Technology"
+        ],
+        "keyword_hits": {
+          "Finance & Banking": [
+            "financial"
+          ],
+          "Real Estate": [
+            "housing",
+            "development",
+            "affordable_housing"
+          ],
+          "Education": [
+            "education",
+            "school"
+          ],
+          "Technology": [
+            "data"
+          ]
+        }
       }
     },
     {
@@ -1380,11 +1430,11 @@
       }
     }
   ],
-  "bills_updated": "2026-12-10T00:44:44.992394+00:00",
+  "bills_updated": "2026-12-11T02:26:29.948992+00:00",
   "bills_count": 10,
-  "donor_alignment_score": 20.0,
+  "donor_alignment_score": 25.0,
   "alec_match_count": 0,
-  "donor_match_count": 4,
+  "donor_match_count": 5,
   "edgar_status": "unresolved",
   "votes_fail_count": 66,
   "top_donors_list": [

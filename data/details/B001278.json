@@ -930,6 +930,57 @@
   "last_updated": "2026-12-10T20:47:16.123565",
   "bills": [
     {
+      "bill_id": "HR11276-119",
+      "title": "Tax Refund Protection Act",
+      "type": "HR",
+      "number": "11276",
+      "congress": 119,
+      "introduced_date": "2026-12-09",
+      "latest_action": "Referred to the House Committee on Ways and Means.",
+      "url": "https://api.congress.gov/v3/bill/119/hr/11276?format=json",
+      "keywords": [
+        "tax",
+        "return",
+        "refund",
+        "taxpayer",
+        "preparer",
+        "anticipation",
+        "services",
+        "disclosures",
+        "preparers",
+        "secretary",
+        "preparation",
+        "person",
+        "instrument",
+        "amount",
+        "fees",
+        "receive",
+        "code",
+        "described",
+        "representative",
+        "internal"
+      ],
+      "has_text": true,
+      "similarity_score": null,
+      "alec_best_similarity": 0.087,
+      "match_type": null,
+      "alec_match": null,
+      "similar_member_bills": [],
+      "cosponsors": [],
+      "donor_interest": {
+        "match": true,
+        "matched_industries": [
+          "Finance & Banking"
+        ],
+        "keyword_hits": {
+          "Finance & Banking": [
+            "financial",
+            "interest"
+          ]
+        }
+      }
+    },
+    {
       "bill_id": "HRES1676-119",
       "title": "Supporting the designation of November 2026 as \"National Homeless Children and Youth Awareness Month\".",
       "type": "HRES",
@@ -963,9 +1014,15 @@
       "has_text": true,
       "similarity_score": null,
       "alec_best_similarity": 0.08,
-      "match_type": null,
+      "match_type": "member_bill",
       "alec_match": null,
-      "similar_member_bills": [],
+      "similar_member_bills": [
+        {
+          "bill_id": "SRES986-119",
+          "sponsor_id": "A000382",
+          "similarity_score": 0.946
+        }
+      ],
       "cosponsors": [],
       "donor_interest": {
         "match": true,
@@ -1365,7 +1422,7 @@
       ],
       "has_text": true,
       "similarity_score": null,
-      "alec_best_similarity": 0.093,
+      "alec_best_similarity": 0.092,
       "match_type": null,
       "alec_match": null,
       "similar_member_bills": [],
@@ -1451,85 +1508,9 @@
           ]
         }
       }
-    },
-    {
-      "bill_id": "HR8256-119",
-      "title": "Senior Hunger Prevention Act of 2026",
-      "type": "HR",
-      "number": "8256",
-      "congress": 119,
-      "introduced_date": "2026-04-14",
-      "latest_action": "Referred to the House Committee on Agriculture.",
-      "url": "https://api.congress.gov/v3/bill/119/hr/8256?format=json",
-      "keywords": [
-        "program",
-        "food",
-        "nutrition",
-        "assistance",
-        "secretary",
-        "adults",
-        "supplemental",
-        "older",
-        "state",
-        "disabilities",
-        "delivery",
-        "retail",
-        "pilot",
-        "eligible",
-        "entity",
-        "farmers",
-        "costs",
-        "fiscal",
-        "described",
-        "grant"
-      ],
-      "has_text": true,
-      "similarity_score": null,
-      "alec_best_similarity": 0.072,
-      "match_type": "member_bill",
-      "alec_match": null,
-      "similar_member_bills": [
-        {
-          "bill_id": "S4286-119",
-          "sponsor_id": "G000555",
-          "similarity_score": 0.992
-        }
-      ],
-      "cosponsors": [
-        "S001226",
-        "B001318",
-        "B001300",
-        "B001285",
-        "C001068",
-        "D000624",
-        "F000462",
-        "G000599",
-        "J000309",
-        "L000602"
-      ],
-      "donor_interest": {
-        "match": true,
-        "matched_industries": [
-          "Education",
-          "Finance & Banking"
-        ],
-        "keyword_hits": {
-          "Education": [
-            "education",
-            "loan",
-            "grant"
-          ],
-          "Finance & Banking": [
-            "financial",
-            "credit",
-            "loan",
-            "investment"
-          ]
-        }
-      }
     }
   ],
-  "bills_updated": "2026-12-09T23:12:43.235267+00:00",
+  "bills_updated": "2026-12-11T00:55:34.442460+00:00",
   "bills_count": 10,
   "donor_alignment_score": 45.0,
   "alec_match_count": 0,
