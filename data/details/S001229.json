@@ -936,41 +936,126 @@
       "introduced_date": "2026-12-10",
       "latest_action": "Referred to the House Permanent Select Committee on Intelligence.",
       "url": "https://api.congress.gov/v3/bill/119/hr/11364?format=json",
-      "keywords": [],
-      "has_text": false,
+      "keywords": [
+        "obj",
+        "endobj",
+        "stream",
+        "endstream",
+        "wks",
+        "wms",
+        "xms",
+        "ntz",
+        "wko",
+        "xks",
+        "pdf",
+        "vks",
+        "hqq",
+        "ryd",
+        "nau",
+        "hgzy",
+        "zig",
+        "inwj",
+        "ptq",
+        "pwr"
+      ],
+      "has_text": true,
       "similarity_score": null,
       "alec_best_similarity": 0.0,
-      "match_type": null,
+      "match_type": "member_bill",
       "alec_match": null,
-      "similar_member_bills": [],
+      "similar_member_bills": [
+        {
+          "bill_id": "HR9638-119",
+          "sponsor_id": "S001205",
+          "similarity_score": 0.928
+        },
+        {
+          "bill_id": "HR9714-119",
+          "sponsor_id": "S001221",
+          "similarity_score": 0.926
+        },
+        {
+          "bill_id": "HR9782-119",
+          "sponsor_id": "J000305",
+          "similarity_score": 0.926
+        }
+      ],
       "cosponsors": [],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Technology"
+        ],
+        "keyword_hits": {
+          "Technology": [
+            "surveillance"
+          ]
+        }
       }
     },
     {
       "bill_id": "HR11310-119",
-      "title": "To counter scam compounds and hold transnational criminal organizations and human traffickers accountable.",
+      "title": "Dismantle SCAMS Act",
       "type": "HR",
       "number": "11310",
       "congress": 119,
       "introduced_date": "2026-12-09",
       "latest_action": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "url": "https://api.congress.gov/v3/bill/119/hr/11310?format=json",
-      "keywords": [],
-      "has_text": false,
+      "keywords": [
+        "scam",
+        "compounds",
+        "trafficking",
+        "human",
+        "criminal",
+        "organizations",
+        "foreign",
+        "transnational",
+        "compound",
+        "operations",
+        "victims",
+        "person",
+        "forced",
+        "strategy",
+        "task",
+        "force",
+        "cyber",
+        "enabled",
+        "fraud",
+        "persons"
+      ],
+      "has_text": true,
       "similarity_score": null,
-      "alec_best_similarity": 0.0,
+      "alec_best_similarity": 0.065,
       "match_type": null,
       "alec_match": null,
       "similar_member_bills": [],
-      "cosponsors": [],
+      "cosponsors": [
+        "M001204"
+      ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Finance & Banking",
+          "Real Estate",
+          "Technology"
+        ],
+        "keyword_hits": {
+          "Finance & Banking": [
+            "financial"
+          ],
+          "Real Estate": [
+            "housing",
+            "construction",
+            "property"
+          ],
+          "Technology": [
+            "technology",
+            "internet",
+            "data",
+            "digital"
+          ]
+        }
       }
     },
     {
@@ -1429,11 +1514,11 @@
       }
     }
   ],
-  "bills_updated": "2026-12-12T02:06:36.144160+00:00",
+  "bills_updated": "2026-12-13T00:27:17.497392+00:00",
   "bills_count": 10,
-  "donor_alignment_score": 25.0,
+  "donor_alignment_score": 35.0,
   "alec_match_count": 0,
-  "donor_match_count": 5,
+  "donor_match_count": 7,
   "edgar_status": "unresolved",
   "trades": [
     {

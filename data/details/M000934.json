@@ -923,6 +923,29 @@
   "last_updated": "2026-12-12T21:08:08.693637",
   "bills": [
     {
+      "bill_id": "-119",
+      "title": "",
+      "type": "",
+      "number": "",
+      "congress": 119,
+      "introduced_date": "2026-12-11",
+      "latest_action": "Amendment SA 7077 agreed to in Senate by Unanimous Consent.",
+      "url": "https://api.congress.gov/v3/amendment/119/samdt/7077?format=json",
+      "keywords": [],
+      "has_text": false,
+      "similarity_score": null,
+      "alec_best_similarity": 0.0,
+      "match_type": null,
+      "alec_match": null,
+      "similar_member_bills": [],
+      "cosponsors": [],
+      "donor_interest": {
+        "match": false,
+        "matched_industries": [],
+        "keyword_hits": {}
+      }
+    },
+    {
       "bill_id": "S5902-119",
       "title": "A bill to amend title 38, United States Code, to authorize the Secretary of Veterans Affairs to prepay or advance purchase common carrier travel for beneficiary travel, and for other purposes.",
       "type": "S",
@@ -947,25 +970,62 @@
     },
     {
       "bill_id": "S5887-119",
-      "title": "A bill to designate the Quindaro Townsite National Historic Landmark, and for other purposes.",
+      "title": "Quindaro Townsite National Historic Landmark Act",
       "type": "S",
       "number": "5887",
       "congress": 119,
       "introduced_date": "2026-12-09",
       "latest_action": "Read twice and referred to the Committee on Energy and Natural Resources.",
       "url": "https://api.congress.gov/v3/bill/119/s/5887?format=json",
-      "keywords": [],
-      "has_text": false,
+      "keywords": [
+        "quindaro",
+        "landmark",
+        "kansas",
+        "townsite",
+        "historic",
+        "national",
+        "state",
+        "town",
+        "secretary",
+        "history",
+        "purposes",
+        "resources",
+        "important",
+        "designation",
+        "city",
+        "cooperative",
+        "property",
+        "owner",
+        "government",
+        "introduced"
+      ],
+      "has_text": true,
       "similarity_score": null,
-      "alec_best_similarity": 0.0,
-      "match_type": null,
+      "alec_best_similarity": 0.043,
+      "match_type": "member_bill",
       "alec_match": null,
-      "similar_member_bills": [],
+      "similar_member_bills": [
+        {
+          "bill_id": "HR8276-119",
+          "sponsor_id": "S001228",
+          "similarity_score": 0.889
+        }
+      ],
       "cosponsors": [],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Finance & Banking",
+          "Oil & Gas"
+        ],
+        "keyword_hits": {
+          "Finance & Banking": [
+            "financial"
+          ],
+          "Oil & Gas": [
+            "energy"
+          ]
+        }
       }
     },
     {
@@ -1001,7 +1061,7 @@
       ],
       "has_text": true,
       "similarity_score": null,
-      "alec_best_similarity": 0.103,
+      "alec_best_similarity": 0.102,
       "match_type": "member_bill",
       "alec_match": null,
       "similar_member_bills": [
@@ -1243,36 +1303,13 @@
         "matched_industries": [],
         "keyword_hits": {}
       }
-    },
-    {
-      "bill_id": "-119",
-      "title": "",
-      "type": "",
-      "number": "",
-      "congress": 119,
-      "introduced_date": "2026-09-15",
-      "latest_action": "",
-      "url": "https://api.congress.gov/v3/amendment/119/samdt/6771?format=json",
-      "keywords": [],
-      "has_text": false,
-      "similarity_score": null,
-      "alec_best_similarity": 0.0,
-      "match_type": null,
-      "alec_match": null,
-      "similar_member_bills": [],
-      "cosponsors": [],
-      "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
-      }
     }
   ],
-  "bills_updated": "2026-12-12T03:20:29.865209+00:00",
+  "bills_updated": "2026-12-13T01:14:19.902289+00:00",
   "bills_count": 10,
-  "donor_alignment_score": 0.0,
+  "donor_alignment_score": 5.0,
   "alec_match_count": 0,
-  "donor_match_count": 0,
+  "donor_match_count": 1,
   "edgar_status": "unresolved",
   "trades": [
     {

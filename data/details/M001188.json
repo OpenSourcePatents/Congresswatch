@@ -1077,7 +1077,7 @@
       ],
       "has_text": true,
       "similarity_score": null,
-      "alec_best_similarity": 0.084,
+      "alec_best_similarity": 0.083,
       "match_type": "member_bill",
       "alec_match": null,
       "similar_member_bills": [
@@ -1095,13 +1095,18 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
-          "Finance & Banking"
+          "Finance & Banking",
+          "Education"
         ],
         "keyword_hits": {
           "Finance & Banking": [
             "financial",
             "credit",
             "investment"
+          ],
+          "Education": [
+            "education",
+            "school"
           ]
         }
       }
@@ -1162,9 +1167,15 @@
         "D000096"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Education"
+        ],
+        "keyword_hits": {
+          "Education": [
+            "school"
+          ]
+        }
       }
     },
     {
@@ -1315,9 +1326,16 @@
         "L000562"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Education"
+        ],
+        "keyword_hits": {
+          "Education": [
+            "school",
+            "charter"
+          ]
+        }
       }
     },
     {
@@ -1403,7 +1421,7 @@
       ],
       "has_text": true,
       "similarity_score": null,
-      "alec_best_similarity": 0.099,
+      "alec_best_similarity": 0.098,
       "match_type": "member_bill",
       "alec_match": null,
       "similar_member_bills": [
@@ -1424,7 +1442,8 @@
         "match": true,
         "matched_industries": [
           "Finance & Banking",
-          "Real Estate"
+          "Real Estate",
+          "Education"
         ],
         "keyword_hits": {
           "Finance & Banking": [
@@ -1432,6 +1451,12 @@
           ],
           "Real Estate": [
             "development"
+          ],
+          "Education": [
+            "education",
+            "teacher",
+            "college",
+            "grant"
           ]
         }
       }
@@ -1483,17 +1508,23 @@
         "F000466"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Education"
+        ],
+        "keyword_hits": {
+          "Education": [
+            "education"
+          ]
+        }
       }
     }
   ],
-  "bills_updated": "2026-12-12T01:27:50.888426+00:00",
+  "bills_updated": "2026-12-12T23:52:10.534600+00:00",
   "bills_count": 10,
-  "donor_alignment_score": 10.0,
+  "donor_alignment_score": 25.0,
   "alec_match_count": 0,
-  "donor_match_count": 2,
+  "donor_match_count": 5,
   "edgar_status": "unresolved",
   "votes_fail_count": 67,
   "travel": [
