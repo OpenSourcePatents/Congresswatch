@@ -976,11 +976,16 @@
       "donor_interest": {
         "match": true,
         "matched_industries": [
-          "Real Estate"
+          "Finance & Banking",
+          "Mining & Natural Resources"
         ],
         "keyword_hits": {
-          "Real Estate": [
-            "property"
+          "Finance & Banking": [
+            "interest"
+          ],
+          "Mining & Natural Resources": [
+            "mining",
+            "mineral"
           ]
         }
       }
@@ -1097,9 +1102,18 @@
         "H001098"
       ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Mining & Natural Resources"
+        ],
+        "keyword_hits": {
+          "Mining & Natural Resources": [
+            "mining",
+            "mineral",
+            "public_land",
+            "lease"
+          ]
+        }
       }
     },
     {
@@ -1155,14 +1169,14 @@
         "match": true,
         "matched_industries": [
           "Technology",
-          "Real Estate"
+          "Finance & Banking"
         ],
         "keyword_hits": {
           "Technology": [
             "privacy"
           ],
-          "Real Estate": [
-            "construction"
+          "Finance & Banking": [
+            "financial"
           ]
         }
       }
@@ -1409,11 +1423,11 @@
       }
     }
   ],
-  "bills_updated": "2026-12-13T01:01:19.625659+00:00",
+  "bills_updated": "2026-12-14T00:48:29.922792+00:00",
   "bills_count": 10,
-  "donor_alignment_score": 10.0,
+  "donor_alignment_score": 15.0,
   "alec_match_count": 0,
-  "donor_match_count": 2,
+  "donor_match_count": 3,
   "edgar_status": "unresolved",
   "travel": [
     {
