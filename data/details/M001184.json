@@ -936,18 +936,63 @@
       "introduced_date": "2026-12-11",
       "latest_action": "Referred to the House Committee on the Judiciary.",
       "url": "https://api.congress.gov/v3/bill/119/hr/11387?format=json",
-      "keywords": [],
-      "has_text": false,
+      "keywords": [
+        "obj",
+        "endobj",
+        "stream",
+        "pdf",
+        "font",
+        "procset",
+        "text",
+        "endstream",
+        "wks",
+        "sht",
+        "khk",
+        "yuc",
+        "jykccca",
+        "jlka",
+        "bvxq",
+        "ddlz",
+        "bdx",
+        "kkc",
+        "hkdt",
+        "cse"
+      ],
+      "has_text": true,
       "similarity_score": null,
       "alec_best_similarity": 0.0,
-      "match_type": null,
+      "match_type": "member_bill",
       "alec_match": null,
-      "similar_member_bills": [],
-      "cosponsors": [],
+      "similar_member_bills": [
+        {
+          "bill_id": "HR11232-119",
+          "sponsor_id": "S001216",
+          "similarity_score": 0.99
+        },
+        {
+          "bill_id": "HR10793-119",
+          "sponsor_id": "S001228",
+          "similarity_score": 0.989
+        },
+        {
+          "bill_id": "HR9117-119",
+          "sponsor_id": "L000600",
+          "similarity_score": 0.985
+        }
+      ],
+      "cosponsors": [
+        "G000600"
+      ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Technology"
+        ],
+        "keyword_hits": {
+          "Technology": [
+            "digital"
+          ]
+        }
       }
     },
     {
@@ -1091,7 +1136,7 @@
         {
           "bill_id": "HR10890-119",
           "sponsor_id": "M001199",
-          "similarity_score": 0.986
+          "similarity_score": 0.987
         },
         {
           "bill_id": "HR11233-119",
@@ -1436,11 +1481,11 @@
       }
     }
   ],
-  "bills_updated": "2026-12-14T00:22:26.335213+00:00",
+  "bills_updated": "2026-12-15T05:33:33.075570+00:00",
   "bills_count": 10,
-  "donor_alignment_score": 20.0,
+  "donor_alignment_score": 25.0,
   "alec_match_count": 0,
-  "donor_match_count": 4,
+  "donor_match_count": 5,
   "edgar_status": "unresolved",
   "fec_cycle": 2026,
   "top_donors_list": [

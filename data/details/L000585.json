@@ -938,18 +938,63 @@
       "introduced_date": "2026-12-09",
       "latest_action": "Referred to the House Permanent Select Committee on Intelligence.",
       "url": "https://api.congress.gov/v3/bill/119/hr/11305?format=json",
-      "keywords": [],
-      "has_text": false,
+      "keywords": [
+        "obj",
+        "endobj",
+        "stream",
+        "pdf",
+        "font",
+        "procset",
+        "text",
+        "endstream",
+        "wms",
+        "wks",
+        "wko",
+        "xfgv",
+        "kno",
+        "outx",
+        "btd",
+        "zfs",
+        "axd",
+        "qef",
+        "fhwl",
+        "ltw"
+      ],
+      "has_text": true,
       "similarity_score": null,
       "alec_best_similarity": 0.0,
-      "match_type": null,
+      "match_type": "member_bill",
       "alec_match": null,
-      "similar_member_bills": [],
-      "cosponsors": [],
+      "similar_member_bills": [
+        {
+          "bill_id": "S5744-119",
+          "sponsor_id": "M001244",
+          "similarity_score": 0.989
+        },
+        {
+          "bill_id": "HR9702-119",
+          "sponsor_id": "C001119",
+          "similarity_score": 0.983
+        },
+        {
+          "bill_id": "S5001-119",
+          "sponsor_id": "M001244",
+          "similarity_score": 0.983
+        }
+      ],
+      "cosponsors": [
+        "G000583"
+      ],
       "donor_interest": {
-        "match": false,
-        "matched_industries": [],
-        "keyword_hits": {}
+        "match": true,
+        "matched_industries": [
+          "Technology"
+        ],
+        "keyword_hits": {
+          "Technology": [
+            "artificial_intelligence"
+          ]
+        }
       }
     },
     {
@@ -1485,11 +1530,11 @@
       }
     }
   ],
-  "bills_updated": "2026-12-14T00:18:27.329305+00:00",
+  "bills_updated": "2026-12-15T05:29:25.380175+00:00",
   "bills_count": 10,
-  "donor_alignment_score": 15.0,
+  "donor_alignment_score": 20.0,
   "alec_match_count": 0,
-  "donor_match_count": 3,
+  "donor_match_count": 4,
   "edgar_status": "unresolved",
   "travel": [
     {
